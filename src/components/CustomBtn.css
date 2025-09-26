@@ -1,0 +1,20 @@
+.actionBtn {
+    background-color: #007bff !important;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.buyBtn {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.actionBtn:hover, .buyBtn:hover {
+    opacity: 0.8;
+}
